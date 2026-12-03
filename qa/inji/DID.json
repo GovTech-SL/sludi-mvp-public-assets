@@ -1,23 +1,23 @@
 {
-  "assertionMethod": [
-    "did:web:minoli-alles7.github.io:DID:live"
-  ],
-  "service": [],
-  "id": "did:web:minoli-alles7.github.io:DID:live",
-  "verificationMethod": [
-    {
-      "publicKeyMultibase": "z6Mkpsmhc3RVBX8vnHNcmpeUqC85gJJn9dV2S1EntQ6SARVM",
-      "controller": "did:web:minoli-alles7.github.io:DID:live",
-      "id": "did:web:minoli-alles7.github.io:DID:live#qMHesQkUvHMD9xe5hH8OtamYMLaDQjftjqOInqOgCg4",
-      "type": "Ed25519VerificationKey2020",
-      "@context": "https://w3id.org/security/suites/ed25519-2020/v1"
-    }
-  ],
   "@context": [
     "https://www.w3.org/ns/did/v1"
   ],
+  "id": "did:web:govtech-sl.github.io:sludi-mvp-public-assets:qa:inji",
   "alsoKnownAs": [],
+  "service": [],
+  "verificationMethod": [
+    {
+      "@context": "https://w3id.org/security/suites/ed25519-2020/v1",
+      "id": "did:web:govtech-sl.github.io:sludi-mvp-public-assets:qa:inji#qMHesQkUvHMD9xe5hH8OtamYMLaDQjftjqOInqOgCg4",
+      "type": "Ed25519VerificationKey2020",
+      "controller": "did:web:govtech-sl.github.io:sludi-mvp-public-assets:qa:inji",
+      "publicKeyMultibase": "z6Mkpsmhc3RVBX8vnHNcmpeUqC85gJJn9dV2S1EntQ6SARVM"
+    }
+  ],
   "authentication": [
-    "did:web:minoli-alles7.github.io:DID:live"
+    "did:web:govtech-sl.github.io:sludi-mvp-public-assets:qa:inji#qMHesQkUvHMD9xe5hH8OtamYMLaDQjftjqOInqOgCg4"
+  ],
+  "assertionMethod": [
+    "did:web:govtech-sl.github.io:sludi-mvp-public-assets:qa:inji#qMHesQkUvHMD9xe5hH8OtamYMLaDQjftjqOInqOgCg4"
   ]
 }
